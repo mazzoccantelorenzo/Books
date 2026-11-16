@@ -32,6 +32,10 @@ I’m a big fan of professional self-care and personal development books, but my
 
 - **Tidy first?** — Kent Beck
 
+- **Ultralearning** — Scott H. Young  
+  *(Master Hard Skills, Outsmart the Competition, and Accelerate Your Career)*
+
+
   
 - **Clean Code** — Robert C. Martin
 (A handbook of agile software craftsmanship)
