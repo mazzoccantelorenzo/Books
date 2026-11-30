@@ -16,6 +16,8 @@ I’m a big fan of professional self-care and personal development books, but my
 
 ## Completed
 
+- **Code Simplicity** — Max Kanat-Alexander
+
 - **Atomic Habits** — James Clear  
   *(Tiny changes, remarkable results)*
 
